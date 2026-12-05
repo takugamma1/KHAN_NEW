@@ -198,7 +198,7 @@
         "peek": 64,
         "tab_bg": "#0c0c0c",
         "bg_image": "shopify://shop_images/pc_info.png",
-        "bg_image_mobile": "shopify://shop_images/ChatGPT_Image_Jun_29_2026_08_29_22_AM.png",
+        "bg_image_mobile": "shopify://shop_images/phone_info.png",
         "top_overlay": 0,
         "bg_height_mobile": 180,
         "bg_pos_mobile": 100,
