@@ -13,7 +13,7 @@
       "type": "khan-preworkout-hero",
       "name": "Pre-workout hero",
       "settings": {
-        "bg_image": "shopify://shop_images/Vurtene_1.webp",
+        "bg_video": "shopify://files/videos/output_lean_white.mp4",
         "bg_video_file": "khan-jar-preworkout.mp4",
         "bg_video_poster_file": "khan-jar-preworkout-poster.jpg",
         "bg_video_fallback_file": "khan-jar-preworkout-sprite.jpg",
@@ -29,10 +29,12 @@
         "corner_top": 96,
         "eyebrow": "",
         "heading": "<p>KHAN<strong><br/>PRE-<br/>WORKOUT</strong></p>",
+        "show_sku": true,
+        "sku_label": "Арт. №",
         "subtext": "<p>Чиста енергия, без срив.<br/>Троен източник на кофеин.</p>",
         "show_asterisk": false,
         "right_heading": "ФОРМУЛАТА",
-        "right_text": "<p>Четиринадесет съставки, разделени в четири системи. <br/>Пъмп и издръжливост. <br/>Плавна енергия без срив.<strong> </strong>Фокус, без нервност. Адаптогени за устойчивост. Всяка съставка е на клинична доза, не за да изглежда добре на етикета, а за да работи в залата.</p>",
+        "right_text": "<p>Четиринадесет съставки, разделени в четири системи.&nbsp;<br/>Пъмп и издръжливост.&nbsp;<br/>Плавна енергия без срив.<strong> </strong>Фокус, без нервност. Адаптогени за устойчивост. Всяка съставка е на клинична доза, не за да изглежда добре на етикета, а за да работи в залата.</p>",
         "bg_color": "#ffffff",
         "text_color": "#000000",
         "muted_color": "#000000",
@@ -45,10 +47,8 @@
         "right_width": 230,
         "max_width": 1680,
         "padding_y": 160,
-        "color_scheme": "",
-        "show_sku": true,
-        "sku_label": "Арт. №",
-        "padding_top_mobile": 116
+        "padding_top_mobile": 116,
+        "color_scheme": ""
       }
     },
     "khan_ingredients_hero_JggNdr": {
@@ -197,7 +197,7 @@
         "facts_opacity": 80,
         "peek": 64,
         "tab_bg": "#0c0c0c",
-        "bg_image": "shopify://shop_images/Untitled_design_-_2026-06-26T151331.478.png",
+        "bg_image": "shopify://shop_images/pc_info.png",
         "bg_image_mobile": "shopify://shop_images/ChatGPT_Image_Jun_29_2026_08_29_22_AM.png",
         "top_overlay": 0,
         "bg_height_mobile": 180,
@@ -596,6 +596,7 @@
         "position": "bottom",
         "stop_at_footer": true,
         "bottom_offset": 12,
+        "bottom_offset_mobile": 22,
         "max_width": 1000,
         "bar_height": 56,
         "radius": 60,
@@ -613,8 +614,7 @@
         "accent_color": "#ffffff",
         "button_top": "#560b1e",
         "button_bottom": "#3b0211",
-        "button_text": "#ffffff",
-        "bottom_offset_mobile": 22
+        "button_text": "#ffffff"
       }
     }
   },

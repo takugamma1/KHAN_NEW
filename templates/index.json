@@ -262,7 +262,7 @@
       "type": "khan-launch-hero",
       "name": "Launch hero",
       "settings": {
-        "image": "shopify://shop_images/final_showcase.gif",
+        "video": "shopify://files/videos/output_white.mp4",
         "video_file": "khan-jar-launch.mp4",
         "video_poster_file": "khan-jar-launch-poster.jpg",
         "video_fallback_file": "khan-jar-launch-sprite.jpg",
